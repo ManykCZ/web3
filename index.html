@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Autoskola - Profesionální výuka řízení v Praze</title>
+    <link rel="stylesheet" href="autoskola-style.css">
+     <!-- Be Vietnam Pro Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/24a1d1581a.js" crossorigin="anonymous"></script>
+    <link rel="icon" type="image/png" sizes="32x32" href="images/autoskola-znak.png">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="navbar-container">
+                <a href="index.html" class="navbar-logo">Autoskola</a>
+                <button class="navbar-toggle" id="navbar-toggle">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+                <ul class="navbar-menu" id="navbar-menu">
+                    <li><a href="#uvod" class="active">Úvod</a></li>
+                    <li><a href="#sluzby">Kurzy</a></li>
+                    <li><a href="#cenik">Ceník</a></li>
+                    <li><a href="#kontakt">Kontakt</a></li>
+                    <li><a href="https://etesty.md.gov.cz/" target="_blank">E-Testy</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="uvod">
+            <div class="hero-container">
+                <h1 class="hero-title">Vaše cesta k řidičskému průkazu</h1>
+                <p class="hero-subtitle">Profesionální autoškola v Praze s osobním přístupem a moderními vozidly</p>
+                <a href="#sluzby" class="hero-btn">Zjistit více</a>
+
+                <div class="hero-stats">
+                    <div class="stat">
+                        <div class="stat-number" data-target="100">+</div>
+                        <div class="stat-label">Úspěšných absolventů</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number" data-target="95">0%</div>
+                        <div class="stat-label">Úspěšnost u zkoušek</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number" data-target="5">0</div>
+                        <div class="stat-label">Let zkušeností</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services" id="sluzby">
+            <div class="services-container">
+                <div class="section-header">
+                    <span class="section-badge">Naše služby</span>
+                    <h2 class="section-title">Co nabízíme</h2>
+                    <p class="section-subtitle">Vyberte si kurz, který vám nejvíce vyhovuje</p>
+                </div>
+
+                <div class="services-grid">
+                    <!-- Kondiční jízdy Card -->
+                    <div class="service-card">
+                            <div class="card-icon">
+                                <!-- <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="1" y="3" width="15" height="13"></rect>
+                                    <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon>
+                                    <circle cx="5.5" cy="18.5" r="2.5"></circle>
+                                    <circle cx="18.5" cy="18.5" r="2.5"></circle>
+                                </svg> -->
+                                <svg 
+                                    class="custom-icon" 
+                                    viewBox="0 0 24 24" 
+                                    xmlns="http://www.w3.org/2000/svg"
+                                    width="800px" 
+                                    height="800px"
+                                    fill="currentColor"
+                                    aria-hidden="true"
+                                    >
+                                    <path 
+                                        fill-rule="evenodd" 
+                                        clip-rule="evenodd" 
+                                        d="M4 2.75C3.30964 2.75 2.75 3.30964 2.75 4C2.75 4.69036 3.30964 5.25 4 5.25C4.69036 5.25 5.25 4.69036 5.25 4C5.25 3.30964 4.69036 2.75 4 2.75ZM1.25 4C1.25 2.48122 2.48122 1.25 4 1.25C5.51878 1.25 6.75 2.48122 6.75 4C6.75 5.25878 5.90425 6.32002 4.75 6.64648V11.25H11.25V6.64648C10.0957 6.32002 9.25 5.25878 9.25 4C9.25 2.48122 10.4812 1.25 12 1.25C13.5188 1.25 14.75 2.48122 14.75 4C14.75 5.25878 13.9043 6.32002 12.75 6.64648V11.25H16C16.964 11.25 17.6116 11.2484 18.0946 11.1835C18.5561 11.1214 18.7536 11.0142 18.8839 10.8839C19.0142 10.7536 19.1214 10.5561 19.1835 10.0946C19.2484 9.61157 19.25 8.96401 19.25 8V6.64648C18.0957 6.32002 17.25 5.25878 17.25 4C17.25 2.48122 18.4812 1.25 20 1.25C21.5188 1.25 22.75 2.48122 22.75 4C22.75 5.25878 21.9043 6.32002 20.75 6.64648V8.05199C20.75 8.95048 20.7501 9.6997 20.6701 10.2945C20.5857 10.9223 20.4 11.4891 19.9445 11.9445C19.4891 12.4 18.9223 12.5857 18.2945 12.6701C17.6997 12.7501 16.9505 12.75 16.052 12.75L12.75 12.75V17.3535C13.9043 17.68 14.75 18.7412 14.75 20C14.75 21.5188 13.5188 22.75 12 22.75C10.4812 22.75 9.25 21.5188 9.25 20C9.25 18.7412 10.0957 17.68 11.25 17.3535V12.75H4.75V17.3535C5.90425 17.68 6.75 18.7412 6.75 20C6.75 21.5188 5.51878 22.75 4 22.75C2.48122 22.75 1.25 21.5188 1.25 20C1.25 18.7412 2.09575 17.68 3.25 17.3535V6.64648C2.09575 6.32002 1.25 5.25878 1.25 4ZM12 2.75C11.3096 2.75 10.75 3.30964 10.75 4C10.75 4.69036 11.3096 5.25 12 5.25C12.6904 5.25 13.25 4.69036 13.25 4C13.25 3.30964 12.6904 2.75 12 2.75ZM20 2.75C19.3096 2.75 18.75 3.30964 18.75 4C18.75 4.69036 19.3096 5.25 20 5.25C20.6904 5.25 21.25 4.69036 21.25 4C21.25 3.30964 20.6904 2.75 20 2.75ZM17.25 15C17.25 14.5858 17.5858 14.25 18 14.25H20.2857C21.6612 14.25 22.75 15.3839 22.75 16.75C22.75 17.8285 22.0713 18.7624 21.1086 19.1077L22.6396 21.6084C22.8559 21.9616 22.7449 22.4234 22.3916 22.6396C22.0384 22.8559 21.5766 22.7449 21.3604 22.3916L19.4369 19.25H18.75V22C18.75 22.4142 18.4142 22.75 18 22.75C17.5858 22.75 17.25 22.4142 17.25 22V15ZM18.75 17.75H20.2857C20.8038 17.75 21.25 17.3169 21.25 16.75C21.25 16.1831 20.8038 15.75 20.2857 15.75H18.75V17.75ZM4 18.75C3.30964 18.75 2.75 19.3096 2.75 20C2.75 20.6904 3.30964 21.25 4 21.25C4.69036 21.25 5.25 20.6904 5.25 20C5.25 19.3096 4.69036 18.75 4 18.75ZM12 18.75C11.3096 18.75 10.75 19.3096 10.75 20C10.75 20.6904 11.3096 21.25 12 21.25C12.6904 21.25 13.25 20.6904 13.25 20C13.25 19.3096 12.6904 18.75 12 18.75Z"
+                                    />
+                                </svg>
+                            </div>
+                            <h3 class="card-title">Skupina B</h3>
+                            <p class="card-description">Kompletní výuka pro získání řidičského průkazu skupiny B. Příprava na teoretickou i praktickou zkoušku.</p>
+                            <ul class="card-features">
+                                <li>Teoretická výuka</li>
+                                <li>Praktická výuka (min. 28 hodin)</li>
+                                <li>Moderní vozidla</li>
+                                <li>Pomoc s úřady a papírováním</li>
+                            </ul>
+                            <div class="card-footer">
+                                <div class="card-price">
+                                    <span class="price-label">Cena od</span>
+                                    <span class="price-value">21 000 Kč</span>
+                                </div>
+                                <button class="card-btn"><a href="kondicniJizdy.html">Více informací</a></button>
+                            </div>
+                        </div>
+
+                    <!-- Skupina B Card -->
+                    <div class="service-card featured">
+                        <div class="card-icon">
+                            <svg viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
+                                <g fill="currentColor" stroke="none"
+                                transform="translate(0,600) scale(0.1,-0.1)">
+                                    
+                                    <!-- hlavní velký glyph (levá část loga) -->
+                                    <path d="M2623 4211 c-26 -12 -52 -35 -70 -62 l-28 -43 -3 -431 -3 -432 -62 -5 c-76 -6 -117 -26 -154 -75 -27 -35 -28 -40 -28 -163 0 -123 1 -128 28 -163 37 -49 78 -69 154 -75 l62 -5 3 -432 3 -431 28 -43 c45 -68 92 -83 236 -79 108 3 121 5 158 30 24 16 49 44 62 70 20 43 21 57 21 465 l0 420 65 6 c105 8 169 62 184 157 6 34 7 34 54 31 l47 -3 0 46 0 46 -50 0 c-49 0 -50 1 -50 30 0 88 -79 159 -184 167 l-65 6 -3 432 -3 431 -27 41 c-43 65 -92 83 -224 83 -85 0 -118 -5 -151 -19z m253 -109 c32 -21 34 -53 34 -456 l0 -406 -135 0 -135 0 0 415 c0 496 -12 455 133 455 50 0 97 -4 103 -8z m270 -1006 c19 -27 19 -165 0 -192 -14 -18 -30 -19 -371 -19 -416 0 -385 -9 -385 115 0 76 9 102 40 113 8 3 169 5 358 4 327 -2 344 -3 358 -21z m-236 -742 c0 -403 -2 -435 -34 -456 -6 -4 -53 -8 -103 -8 -145 0 -133 -41 -133 455 l0 415 135 0 135 0 0 -406z"/>
+
+                                    <!-- malá písmenka vpravo -->
+                                    <path d="M3460 3895 l0 -145 35 0 c34 0 35 1 35 39 l0 39 52 7 c29 4 62 14 74 22 52 33 56 125 7 163 -21 17 -40 20 -114 20 l-89 0 0 -145z m158 73 c7 -7 12 -22 12 -35 0 -25 -31 -43 -76 -43 -22 0 -24 4 -24 45 l0 45 38 0 c21 0 43 -5 50 -12z"/>
+                                    <path d="M3244 3956 c-3 -8 -4 -27 -2 -43 3 -27 5 -28 71 -31 l67 -3 0 46 0 45 -65 0 c-47 0 -67 -4 -71 -14z"/>
+                                    <path d="M3452 3463 l3 -148 33 -3 32 -3 0 50 c0 47 2 51 25 51 18 0 32 -12 57 -50 30 -45 36 -50 71 -50 42 0 42 4 -7 69 l-25 34 29 29 c42 41 42 98 1 139 -28 28 -33 29 -125 29 l-97 0 3 -147z m166 78 c8 -5 12 -21 10 -37 -3 -27 -6 -29 -55 -32 l-53 -3 0 40 0 41 43 0 c23 0 48 -4 55 -9z"/>
+                                    <path d="M3247 3503 c-4 -3 -7 -24 -7 -45 l0 -38 70 0 70 0 0 45 0 45 -63 0 c-35 0 -67 -3 -70 -7z"/>
+                                    <path d="M3467 3154 c-4 -4 -7 -72 -7 -151 l0 -143 35 0 34 0 3 90 3 91 68 -91 c58 -78 71 -90 97 -90 l30 0 0 151 0 150 -32 -3 -33 -3 -5 -85 -5 -85 -65 85 c-47 61 -73 86 -91 88 -13 2 -28 0 -32 -4z"/>
+                                    <path d="M3460 2540 l0 -152 88 4 c72 3 94 8 120 27 41 29 62 69 62 121 0 52 -21 92 -62 121 -26 19 -48 24 -120 27 l-88 4 0 -152z m182 60 c24 -29 23 -91 -1 -121 -14 -18 -29 -23 -67 -23 l-49 -1 -3 89 -3 89 52 -5 c39 -4 58 -11 71 -28z"/>
+                                    <path d="M3244 2566 c-3 -8 -4 -27 -2 -43 3 -27 5 -28 71 -31 l67 -3 0 46 0 45 -65 0 c-47 0 -67 -4 -71 -14z"/>
+                                    <path d="M3470 2105 l0 -145 110 0 110 0 0 30 0 30 -75 0 -75 0 0 115 0 115 -35 0 -35 0 0 -145z"/>
+                                    <path d="M3244 2111 c-2 -2 -4 -22 -4 -43 l0 -38 70 0 70 0 0 43 0 42 -66 0 c-36 0 -67 -2 -70 -4z"/>
+                                </g>
+                            </svg>
+
+                        </div>
+                        <div class="featured-badge">Nejoblíbenější</div>
+                        <h3 class="card-title">Kondiční jízdy</h3>
+                        <p class="card-description">Zdokonalte své řidičské dovednosti s našimi kondičními jízdami. Ideální pro ty, kteří potřebují obnovit sebevědomí za volantem.</p>
+                        <ul class="card-features">
+                            <li>Flexibilní časové možnosti</li>
+                            <li>Individuální přístup</li>
+                            <li>Jízdy po městě i mimo něj</li>
+                            <li>Zkušení instruktoři</li>
+                        </ul>
+                        <div class="card-footer">
+                            <div class="card-price">
+                                <span class="price-label">Cena od</span>
+                                <span class="price-value">600 Kč/hod</span>
+                            </div>
+                            <button class="card-btn"><a href="kondicniJizdy.html">Více informací</a></button>
+                        </div>
+                    </div>
+
+                    <!-- Doplňkové služby Card -->
+                    <div class="service-card">
+                        <div class="card-icon">
+                            <!-- <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                            </svg> -->
+
+                            <svg fill="#000000" version="1.1" id="Capa_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" 
+                                width="800px" height="800px" viewBox="0 0 565.135 565.135"
+                                xml:space="preserve">
+                            <g>
+                                <g id="iconos_48_">
+                                    <path d="M119.247,408.807l45.364-81.166l-149.07-95.348c0,0-11.36,109.318,49.266,143.561
+                                        C115.68,404.59,119.247,408.807,119.247,408.807z"/>
+                                    <path d="M320.308,24.853c-85.154-29.759-197.351-36.338-219.326-0.039l212.211,128.463L152.676,399.723l80.985,49.027
+                                        l126.12,116.375l190.657,0.01V450.787L446.38,366.99C446.38,366.99,528.923,97.767,320.308,24.853z M285.949,425.34
+                                        l-90.729-54.926l58.962-97.395l90.729,54.927L285.949,425.34z"/>
+                                    <path d="M190.258,530.441l36.854-60.865l-55.3-33.479C171.802,436.088,148.048,504.891,190.258,530.441z"/>
+                                    <polygon points="240.605,310.301 252.271,317.635 246.12,327.657 233.929,320.035 228.954,328.2 241.118,335.803 234.967,345.826 
+                                        222.031,337.842 217.058,346.008 229.975,353.973 222.183,367.637 276.53,400.752 284.605,387.635 296.772,394.861 
+                                        301.746,386.697 289.607,379.488 295.749,369.465 307.782,376.795 312.757,368.629 300.751,361.318 306.902,351.295 
+                                        317.46,357.727 322.434,349.562 311.904,343.149 319.773,330.266 265.532,296.988 257.274,309.488 245.578,302.135 		"/>
+                                    <path d="M48.799,236.232l92.718,56.084l96.323-54.573l3.604-110.648l-92.718-56.084l-96.323,54.573L48.799,236.232z
+                                        M144.07,126.617c31.814,0.507,57.193,26.699,56.687,58.513c-0.508,31.814-26.698,57.193-58.513,56.687
+                                        c-31.814-0.507-57.193-26.699-56.687-58.513C86.064,151.5,112.256,126.12,144.07,126.617z"/>
+                                </g>
+                            </g>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">Doplňkové služby</h3>
+                        <p class="card-description">Nabízíme i další služby jako jízdy se zkušeným řidičem, přípravu na mezinárodní řidičák a individuální lekce.</p>
+                        <ul class="card-features">
+                            <li>Doprovod při první jízdě</li>
+                            <li>Parkování a manévrování</li>
+                            <li>Jízda na dálnici</li>
+                            <li>Konzultace a poradenství</li>
+                        </ul>
+                        <div class="card-footer">
+                            <div class="card-price">
+                                <span class="price-label">Cena</span>
+                                <span class="price-value">Dle dohody</span>
+                            </div>
+                            <button class="card-btn"><a href="kondicniJizdy.html">Více informací</a></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CTA Box -->
+                <div class="cta-box">
+                    <h3 class="cta-title">Máte dotazy nebo se chcete rovnou přihlásit?</h3>
+                    <p class="cta-text">Rádi vám pomůžeme vybrat ten správný kurz a odpovíme na všechny vaše otázky.</p>
+                    <div class="cta-buttons">
+                        <a href="#kontakt" class="cta-btn primary">Kontaktujte nás</a>
+                        <a href="tel:+420123456789" class="cta-btn secondary">Zavolejte nám</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Vehicles Section -->
+        <section class="vehicles" id="vozidla">
+            <div class="vehicles-container">
+                <div class="section-header">
+                    <span class="section-badge">Naše vozidla</span>
+                    <h2 class="section-title">Moderní a bezpečné vozy</h2>
+                    <p class="section-subtitle">Učíme se na nejnovějších modelech vybavených moderními bezpečnostními systémy</p>
+                </div>
+
+                <div class="vehicles-grid">
+                    <div class="vehicles-card">
+                        <div class="vehicles-image">
+                            <img src="images/skoda-rapid.jpg" alt="">
+                        </div>
+                        <div class="vehicles-info">
+                            <h3 class="vehicles-name">Škoda Rapid</h3>
+                            <!-- <p class="vehicle-year">Rok výroby: 2019</p> -->
+                            <ul class="vehicles-features">
+                                <li>Automatická převodovka</li>
+                                <li>Parkovací kamera</li>
+                                <li>Moderní bezpečnostní systémy</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="vehicles-card">
+                        <div class="vehicles-image">
+                            <img src="images/skoda-karoq.jpg" alt="">
+                        </div>
+                        <div class="vehicles-info">
+                            <h3 class="vehicles-name">Škoda Karoq</h3>
+                            <!-- <p class="vehicle-year">Rok výroby: 2019</p> -->
+                            <ul class="vehicles-features">
+                                <li>Manualní převodovka</li>
+                                <li>Parkovací kamera</li>
+                                <li>Moderní bezpečnostní systémy</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="about" id="o-nas">
+            <div class="about-container">
+                <div class="about-content">
+                    <span class="section-badge">O nás</span>
+                    <h2 class="section-title">Proč si vybrat nás?</h2>
+                    <p class="about-text">
+                        Jsme moderní autoškola s dlouholetou tradicí a s osobním přistupem ke každému studentovi. 
+                        Naši zkušení instruktoři vás provedou celým procesem získání řidičského průkazu s trpělivostí 
+                        a profesionalitou.
+                    </p>
+                    <p class="about-text">
+                        Specializujeme se nejen na klasickou výuku řízení, ale také na kondiční jízdy pro ty, 
+                        kteří potřebují obnovit své dovednosti nebo získat sebevědomí za volantem. 
+                        Naše vozidla jsou moderní, bezpečná a pravidelně servisovaná.
+                    </p>
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                            </svg>
+                            <span>Individuální přístup</span>
+                        </div>
+                        <div class="feature-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                            </svg>
+                            <span>Flexibilní termíny</span>
+                        </div>
+                        <div class="feature-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                            </svg>
+                            <span>Moderní vozidla</span>
+                        </div>
+                        <div class="feature-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                            </svg>
+                            <span>Zkušení instruktoři</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="images/skoda-karoq2.jpg" alt="Škoda Karoq">
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact" id="kontakt">
+            <div class="contact-container">
+                <div class="section-header">
+                    <span class="section-badge">Kontakt</span>
+                    <h2 class="section-title">Ozvěte se nám</h2>
+                    <p class="section-subtitle">Rádi odpovíme na všechny vaše dotazy</p>
+                </div>
+
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                                </svg>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Telefon</h3>
+                                <a href="tel:+420123456789">+420 123 456 789</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                    <polyline points="22,6 12,13 2,6"></polyline>
+                                </svg>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Email</h3>
+                                <a href="mailto:info@autoskola.cz">info@autoskola.cz</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Adresa</h3>
+                                <p>Hlavní ulice 123<br>Praha 1, 110 00</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <polyline points="12 6 12 12 16 14"></polyline>
+                                </svg>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Otevírací doba</h3>
+                                <p>Po - Pá: 9:00 - 18:00<br>So: 10:00 - 14:00<br>Ne: Zavřeno</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-map">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3063.7673586366723!2d14.446641376833368!3d50.07949561400356!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x470b949c8fb70e4f%3A0x97913dab1edfe1e5!2zQXV0b8Wha29sYSBIb3LDoXpuw70!5e1!3m2!1scs!2scz!4v1771253175334!5m2!1scs!2scz" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="footer-title">Autoškola - kondiční jízdy</h3>
+                    <p class="footer-text">Profesionální výuka řízení v Praze s osobním přístupem a moderními vozidly</p>
+                </div>
+
+                <div class="footer-section">
+                    <h4 class="footer-heading">Rychlé odkazy</h4>
+                    <ul class="footer-links">
+                        <li><a href="#uvod">Úvod</a></li>
+                        <li><a href="#sluzby">Kurzy</a></li>
+                        <li><a href="#cenik">Ceník</a></li>
+                        <li><a href="#kontakt">Kontakt</a></li>
+                        <li><a href="https://etesty.md.gov.cz/">E-Testy</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <div class="footer-heading">Kontakt</div>
+                    <ul class="footer-contact">
+                        <li><a href="tel:+420123456789">+420 123 456 789</a></li>
+                        <li><a href="mailto:info@autoskola.cz">info@autoskola.cz</a></li>
+                        <li>Hlavní ulice 123, Praha 1</li>
+                    </ul>
+                </div>
+
+                <div class="footec-section">
+                    <h4 class="footer-heading">Sledujte nás</h4>
+                    <div class="footer-social">
+                        <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="autoskola-script.js"></script>
+</body>
+</html>
